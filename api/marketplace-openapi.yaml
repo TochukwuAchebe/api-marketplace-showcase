@@ -1,0 +1,62 @@
+openapi: 3.1.0
+info:
+  title: API Marketplace Showcase API
+  version: 0.1.0
+  description: Public sanitized reference API for marketplace developer onboarding.
+servers:
+  - url: https://api.example.com/v1
+paths:
+  /apis:
+    get:
+      summary: List API products
+      responses:
+        "200":
+          description: API catalogue
+  /apps:
+    post:
+      summary: Register developer app
+      responses:
+        "201":
+          description: App registered
+  /apps/{appId}/credentials:
+    post:
+      summary: Create sandbox credential
+      parameters:
+        - name: appId
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "201":
+          description: Credential created with one-time secret reveal
+  /apps/{appId}/usage:
+    get:
+      summary: Get app usage
+      parameters:
+        - name: appId
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Usage metrics
+  /webhook-subscriptions:
+    post:
+      summary: Create webhook subscription
+      responses:
+        "201":
+          description: Subscription created
+components:
+  schemas:
+    ApiProduct:
+      type: object
+      properties:
+        id:
+          type: string
+        name:
+          type: string
+        lifecycle:
+          type: string
+          enum: [sandbox, beta, ga, deprecated]

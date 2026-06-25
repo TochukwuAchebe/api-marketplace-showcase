@@ -1,0 +1,6 @@
+{
+  "name": "Fictional Partner Sandbox App",
+  "environment": "sandbox",
+  "requestedApis": ["payments", "customer-profile"],
+  "callbackUrl": "https://partner.example.com/webhooks"
+}

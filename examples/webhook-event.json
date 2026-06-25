@@ -1,0 +1,9 @@
+{
+  "id": "evt_demo_001",
+  "type": "app.credential.created",
+  "createdAt": "2026-06-25T12:00:00Z",
+  "data": {
+    "appId": "app_demo_001",
+    "environment": "sandbox"
+  }
+}
