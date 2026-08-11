@@ -2,9 +2,15 @@
 
 Status: public sanitized showcase.
 
+Last updated: 11 August 2026.
+
 > Public sanitized showcase version based on real product experience.
 
 This repository demonstrates how to design and operate an API marketplace and developer ecosystem. It focuses on API product strategy, developer onboarding, app registration, API key management, documentation workflows, governance, analytics, versioning, and deprecation.
+
+## Latest Related Evidence
+
+The current platform work extends this API-product foundation into governed AI and developer-platform systems: BuildAI exposes explicit tool authorization, approvals, evaluation provenance, and deployment gates; Nexra applies API discovery, sandbox, documentation, connection, and MCP concepts inside an authenticated developer console. These are portfolio context signals, not a claim that this repository contains private production code.
 
 ## What This Shows
 
